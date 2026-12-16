@@ -81,9 +81,9 @@ export const HeroSection = () => {
             <div className='bg-green-500 size-2.5 rounded-full relative'>
               <div className='bg-green-500 absolute inset-0 rounded-full animate-ping-large'></div> 
             </div>
-            <h1 className='font-serif text-3xl md:text-5xl text-center mt-8 tracking-wide'>
+            <div className='text-sm font-medium  '>
               Développeur Web
-            </h1>
+            </div>
           </div>
         </div>
         <div className='max-w-lg mx-auto'>
