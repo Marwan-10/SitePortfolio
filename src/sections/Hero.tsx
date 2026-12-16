@@ -87,11 +87,10 @@ export const HeroSection = () => {
           </div>
         </div>
         <div className='max-w-lg mx-auto'>
-          <h1 className='font-serif text-3xl md:text-5xl text-center mt-8 tracking-wide '> Étudiant en M2 Informatique <br></br> Parcours ARIAS <br></br> (Applications Réparties, IA et Sécurité)</h1>
+          <h1 className='font-serif text-3xl md:text-5xl text-center mt-8 tracking-wide '> Diplômé en M2 Informatique <br></br> Parcours ARIAS <br></br> (Applications Réparties, IA et Sécurité)</h1>
           <p className='text-center mt-4 text-white/60 md:text-lg'> Passionné par l&#39;intelligence artificielle, 
             le développement d&#39;applications et la cybersécurité, 
-            je suis diplômé d&#39;un Master Informatique (parcours ARIAS : Applications Réparties, IA et Sécurité).
-            À la recherche de mon premier poste.
+            je suis à la recherche de mon premier poste.
           </p>
         </div>
         <div className='flex flex-col md:flex-row justify-center items-center mt-8 gap-4'> 
