@@ -14,7 +14,7 @@ export const ContactSection = () => {
               <div>
                 <h2 className="font-serif text-2xl md:text:text-3xl "> Prêt à relever de nouveaux défis </h2>
                 <p className="text-sm mt-2 md:text-base">
-                  Actuellement en Master 2 Informatique (parcours ARIAS), je recherche un stage à partir d’avril 2025 pour mettre mes compétences en pratique et pouvoir contribuer à des projets.
+                  Diplômé d'un Master 2 Informatique (ARIAS), je recherche un poste de développeur Web / IA. Disponible immédiatement.
                 </p>
               </div>
               <div>
